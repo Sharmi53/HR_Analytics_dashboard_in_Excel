@@ -24,9 +24,4 @@ An interactive Microsoft Excel workbook designed to analyze employee demographic
 1. Download or clone the repository and open the `.xlsx` workbook in Microsoft Excel.
 2. Go to the **HR Dashboard** tab.
 3. Use the slicers (**Gender**, **Education**, **Department**, **Job Role**) to filter metrics dynamically.
-4. Refer to **Data Dictionary** to verify column definitions and business-question mappings before modifying formulas.
 
-
-
-  <Elicitation label="Add screenshots markdown" query="How do I embed my three dashboard screenshots cleanly at the top of this README?"/>
-</ElicitationsGroup>
